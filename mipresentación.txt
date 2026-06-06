@@ -11,13 +11,24 @@ Esos dos elementos se ontienen de la cuenta de GitHub
 
 Nota: Estos comandos solo se registran una sola vez en una computadora personal
 
-
-
-
-
 Ahora para cargar los archivos del proyecto comando:
 git add . //cargar todos los archivos
 git add nombrelarchivo
 
 Comando para ver estado
 git status
+
+Para el manejo de tamas 
+git branch es para crear una rama
+La rama master es por defecto, y esta es un estandar viejo GitHubLa rama es la principal del proyecto que desde hace 10 años se estandarizo
+
+el comando para entrar a una rama
+git checkout nombrederarama
+
+el comando git remote add origin lo que hace es enlazar el teporsitorio local (lo que esta en tu pc) con el reositorio remoto (lo que va a estar en linea)
+
+El Comando
+git comint -m "aqui va una descripcion de los cambios que se hicieron"
+sirve para tomar "una fotografia de todo lo que hemos hecho"
+este comando sirve para subir los cambis a la rama
+git push origin rama
