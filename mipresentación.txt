@@ -1,0 +1,23 @@
+Este espacio es para que podamos aprender comandos basicos:
+
+primer comando se engarga de poder configurar los elementos de la computadora 
+con el repositorio
+git init
+
+git config --global user.name "AraceliEsquivel"
+git config --global user.email "aesquivelopez@gmail.com"
+
+Esos dos elementos se ontienen de la cuenta de GitHub
+
+Nota: Estos comandos solo se registran una sola vez en una computadora personal
+
+
+
+
+
+Ahora para cargar los archivos del proyecto comando:
+git add . //cargar todos los archivos
+git add nombrelarchivo
+
+Comando para ver estado
+git status
