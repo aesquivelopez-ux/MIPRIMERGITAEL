@@ -32,3 +32,6 @@ git comint -m "aqui va una descripcion de los cambios que se hicieron"
 sirve para tomar "una fotografia de todo lo que hemos hecho"
 este comando sirve para subir los cambis a la rama
 git push origin rama
+
+Esto no se va a ver aun
+prueba de cambios
